@@ -17,7 +17,9 @@ Once the connection is established, the button Launch Audit will be activated. H
 
 # **Report generated**
 
-For portal the generated reported contained four informations:
+## Portal for ArcGIS
+
+For portal, the generated reporte contains four informations:
 
 ![](https://github.com/amahmoodparacha/esritools/blob/master/Images/03_ResultPortal.JPG)
 
