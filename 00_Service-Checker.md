@@ -19,7 +19,7 @@ Once the connection is established, the button Launch Audit will be activated. H
 
 ## Portal for ArcGIS
 
-For portal, the generated reporte contains four informations:
+For portal, the generated report contains four informations:
 
 ![](https://github.com/amahmoodparacha/esritools/blob/master/Images/03_ResultPortal.JPG)
 
@@ -39,3 +39,43 @@ Thes informations are:
 * All federated servers with portal
 
 ![](https://github.com/amahmoodparacha/esritools/blob/master/Images/03_4_ResultPortal.JPG)
+
+## ArcGIS Server
+
+For ArcGIS servers, the report contains following elements:
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_ResultServer.JPG)
+
+* All published services withe associated parameters
+
+https://github.com/amahmoodparacha/esritools/blob/master/Images/04_1_ResultServer.JPG
+
+* Machines which participate in ArcGIS Server site
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_2_ResultServer.JPG)
+
+* Cluster configuration (machines which participate in the cluster)
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_3_ResultServer.JPG)
+
+* Security configurtaion of ArcGIS Server
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_4_ResultServer.JPG)
+
+* Enterprise geodatabse which are registered with an ArcGIS Server
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_5_ResultServer.JPG)
+
+* Folders which are registered with an ArcGIS Server
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_6_ResultServer.JPG)
+
+* Configurtaion of ArcGIS Server directories, log configurtaion and config store
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_7_ResultServer.JPG)
+
+* Version of ArcGIS Server
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_10_ResultServer.JPG)
+
+* Web Adaptors registered with ArcGIS Server
+
+![](https://github.com/amahmoodparacha/esritools/blob/master/Images/04_11_ResultServer.JPG)
