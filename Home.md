@@ -13,4 +13,4 @@ This [tool](https://github.com/amahmoodparacha/esritools/wiki/3.-Modify-Portal-I
 
 This is an arcpy based python [tool](https://github.com/amahmoodparacha/esritools/wiki/4.-Transfer-Service) to publish Map Srvices from the arcgisinput folder of one server to another.
 
-_Please feel free to use and share above tools. In case of problems and errors, please let me know_
+_Please feel free to use and share above tools. In case of problems and errors, please let me know at amahmoodparacha@esrifrance.fr_
